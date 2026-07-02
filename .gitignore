@@ -1,0 +1,13 @@
+venv/
+.env
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+node_modules/
+*.log
+.DS_Store
+*.db
+minio/
+etcd/
+milvus/
